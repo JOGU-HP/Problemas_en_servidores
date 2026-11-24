@@ -1,1 +1,1 @@
-
+Algunos ejercicios de la plataforma SadServer solucionados, documentando nuevos aprendizajes y nuevas propuestas de soluciones, adquiriendo nuevo conocimiento y buscando una explicación a los problemas solucinados
